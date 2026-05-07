@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Policy</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="center-wrapper">
+
+    <div class="center-box">
+
+        <h2>➕ Add Policy</h2>
+
+        <form method="POST">
+            <input type="text" name="number" placeholder="Policy Number" required>
+            <input type="text" name="name" placeholder="Policy Holder Name" required>
+
+            <select name="type">
+                <option>Life</option>
+                <option>Health</option>
+                <option>Vehicle</option>
+            </select>
+
+            <input type="number" name="premium" placeholder="Premium Amount" required>
+
+            <button type="submit">Add Policy</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

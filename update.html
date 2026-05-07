@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Policy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Update Policy</h2>
+
+<form method="POST">
+    <input type="text" value="{{ policy.number }}" disabled>
+    <input type="text" name="name" value="{{ policy.name }}" required>
+
+    <select name="type">
+        <option {% if policy.type == 'Life' %}selected{% endif %}>Life</option>
+        <option {% if policy.type == 'Health' %}selected{% endif %}>Health</option>
+        <option {% if policy.type == 'Vehicle' %}selected{% endif %}>Vehicle</option>
+    </select>
+
+    <input type="number" name="premium" value="{{ policy.premium }}" required>
+
+    <button class="btn" type="submit">Update</button>
+</form>
+
+</body>
+</html>
